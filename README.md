@@ -14,7 +14,6 @@ To handle the door's inertia safely and avoid hard collisions, I designed a simp
 
 ## Hardware & Wiring
 
-Full parts list: [BOM_EN.xlsx](BOM_EN.xlsx)  
 Wiring diagram: [wiring-schematic.svg](wiring-schematic.svg)
 # Bill of Materials (BOM) – Automatic Sliding Door
 
