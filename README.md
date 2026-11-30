@@ -40,12 +40,3 @@ Wiring diagram: [wiring-schematic.svg](wiring-schematic.svg)
 ## Mechanical Design (3D Printed Parts)
 
 All four brackets are designed parametrically in Python (`build123d`) to print in **PETG** (`5–6` perimeters, `40–50%` infill, **0 supports**):
-
-## Firmware
-For **Arduino IDE**
-
-- Library: `gin66/FastAccelStepper`
-- Edit mechanical/speed parameters in `config.h`:
-  - Keep `#define DRIVE_PROFILE PROFILE_TEST` for initial bench testing, then switch to `PROFILE_36V`.
-  - Measure and update `DOOR_STROKE_MM`, `POS_HALL_CLOSED_MM`, and `POS_HALL_OPEN_MM` after mounting.
-  - If the door homes away from the closed endstop, flip `INVERT_MOTOR_DIR` to `true`.
