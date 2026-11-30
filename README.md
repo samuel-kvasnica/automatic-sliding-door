@@ -18,7 +18,7 @@ Wiring diagram: [wiring-schematic.svg](wiring-schematic.svg)
 # Bill of Materials (BOM) – Automatic Sliding Door
 
 | # | Category | Component | Specification / Included Items | Qty | Price (€) |
-| :-: | :--- | :--- | :--- | :-: | :-: | :--- |
+| :-: | :--- | :--- | :--- | :-: | :-: |
 | 1 | Power | **Mean Well ELG-150-36A PSU** | 36 V DC / 4.17 A (150 W) | 1 pcs | 15.00 | 
 | 2 | Motor | **NEMA 23 Stepper Motor** |(1.26 Nm, 3.0 A, Ø8 mm D-shaft) | 1 pcs | 22.00 | 
 | 3 | Electronics | **DM542 Stepper Driver** | 20–50 V DC, max 4.2 A, 1/8 microstepping | 1 pcs | 18.00 | 
